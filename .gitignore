@@ -1,4 +1,13 @@
+# Python
 __pycache__/
 *.pyc
 .venv/
-results/
+# Resultados de los experimentos y salidas de los ejemplos
+resultados/
+salida_camara/
+# ROS 2 (colcon)
+ros2/ros2_ws/build/
+ros2/ros2_ws/install/
+ros2/ros2_ws/log/
+*.mcap
+*.db3

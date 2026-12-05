@@ -6,6 +6,8 @@ positivo es a la derecha. Así el mismo escenario se puede poner en cualquier
 mapa o punto de salida, y siempre queda igual.
 """
 
+from __future__ import annotations
+
 import carla
 
 
@@ -56,6 +58,23 @@ def obstacle_blueprint(bp_lib):
                 if bp.has_attribute("number_of_wheels")
                 and bp.get_attribute("number_of_wheels").as_int() == 4]
     return vehicles[0], True
+
+
+def jitter_layout(layout, seed, forward_std=1.0, lateral_std=0.4):
+    """Mueve un poco cada obstáculo (ruido gaussiano reproducible con la semilla).
+
+    Las paredes (pasillo, trampa) se mueven en bloque para que no se abran huecos:
+    se aplica el mismo desplazamiento a todo el escenario más un ruido chico por pieza.
+    """
+    import numpy as np
+
+    rng = np.random.default_rng(seed)
+    shift_f = rng.normal(0.0, forward_std)
+    shift_l = rng.normal(0.0, lateral_std)
+    out = []
+    for f, l in layout:
+        out.append((f + shift_f + rng.normal(0.0, 0.1), l + shift_l + rng.normal(0.0, 0.05)))
+    return out
 
 
 def spawn_obstacles(world, bp_lib, start: carla.Transform, layout):

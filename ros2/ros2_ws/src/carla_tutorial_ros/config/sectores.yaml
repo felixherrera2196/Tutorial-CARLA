@@ -1,0 +1,16 @@
+# Parámetros del nodo sectores_lidar (capítulo 12).
+# Ajusta topic_lidar al nombre que veas con:  ros2 topic list | grep -i lidar
+sectores_lidar:
+  ros__parameters:
+    topic_lidar: /carla/ego/lidar
+    topic_salida: /carla/ego/sectores
+    rango: 50.0          # igual al "range" del LiDAR en python/10_ros2_ego.py
+    n_sectores: 5
+    fov: 180.0
+    altura_sensor: 1.8   # igual a la z del montaje del LiDAR
+    margen_suelo: 0.3
+    radio_propio: 3.0
+
+radar_sectores:
+  ros__parameters:
+    rango: 50.0

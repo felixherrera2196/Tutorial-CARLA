@@ -1,2 +1,0 @@
-numpy>=1.24
-# El cliente "carla" se instala aparte, con la misma versión que el servidor (ver docs/01-instalacion.md)

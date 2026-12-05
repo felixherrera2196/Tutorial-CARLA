@@ -21,7 +21,7 @@ import numpy as np
 import carla
 
 from lidar_utils import points_to_sectors
-from scenarios import SCENARIOS, spawn_obstacles
+from scenarios import SCENARIOS, jitter_layout, spawn_obstacles
 
 
 @dataclass
@@ -161,14 +161,22 @@ class CarlaEnv:
             "speed": math.sqrt(v.x**2 + v.y**2 + v.z**2),           # m/s
         }
 
-    def reset(self, scenario: str = "abierto") -> dict:
+    def reset(self, scenario: str = "abierto", seed: int | None = None, spawn_index: int | None = None) -> dict:
+        """Empieza un episodio.
+
+        seed: si se da, los obstáculos se mueven un poco (reproducible con esa semilla).
+              Sin semilla el escenario queda exactamente como está definido.
+        spawn_index: punto de salida para este episodio (por defecto el de la configuración).
+        """
         c = self.cfg
+        if spawn_index is None:
+            spawn_index = c.spawn_index
         self._destroy_actors()
         self._lidar_queue = queue.Queue()
         self._collided = False
         self._collision_with = None
 
-        start = self.spawn_points[c.spawn_index]
+        start = self.spawn_points[spawn_index]
         self.vehicle = self.world.try_spawn_actor(self._vehicle_blueprint(), start)
         if self.vehicle is None:
             raise RuntimeError("No se pudo crear el vehículo. Cambia spawn_index.")
@@ -185,7 +193,10 @@ class CarlaEnv:
         )
         self.collision_sensor.listen(self._on_collision)
 
-        self.obstacles = spawn_obstacles(self.world, self.bp_lib, start, SCENARIOS[scenario])
+        layout = SCENARIOS[scenario]
+        if seed is not None:
+            layout = jitter_layout(layout, seed)
+        self.obstacles = spawn_obstacles(self.world, self.bp_lib, start, layout)
 
         fwd = start.get_forward_vector()
         self.start = start.location

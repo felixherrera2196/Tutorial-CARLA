@@ -1,0 +1,4 @@
+numpy
+opencv-python>=4.8
+# El cliente "carla" NO va aquí: debe coincidir con la versión del servidor.
+# Se instala con scripts/02_crear_entorno_python.sh (ver capítulo 3).
