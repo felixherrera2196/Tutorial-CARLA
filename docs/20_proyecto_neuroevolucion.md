@@ -1,6 +1,6 @@
-# 18. Proyecto · Neuroevolución: entrenar la red con un algoritmo genético
+# 20. Proyecto · Neuroevolución: entrenar la red con un algoritmo genético
 
-[⬅️ Anterior](17_proyecto_escenarios.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 19. Experimentos y resultados](19_proyecto_experimentos.md)
+[⬅️ Anterior](19_proyecto_escenarios.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 21. Experimentos y resultados](21_proyecto_experimentos.md)
 
 ---
 
@@ -13,6 +13,10 @@
 ---
 
 ## 🧠 Cómo funciona
+
+> 📘 Si todavía no lo hiciste, primero sigue el [capítulo 16](16_aprende_evolutivos.md): ahí
+> se construye todo esto paso a paso con ejercicios, y el ejercicio EV5 es este mismo
+> entrenamiento en un mundo 2D.
 
 ### La red
 
@@ -176,4 +180,4 @@ python proyecto/src/entrenar.py ... --ocultas 16 --salida resultados/oculta16_s1
 - Terminaste al menos un entrenamiento completo y la curva de aprendizaje convergió.
 - El mejor individuo llega a la meta en `abierto`, `disperso` y `pasillo`.
 
-[⬅️ Anterior](17_proyecto_escenarios.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 19. Experimentos y resultados](19_proyecto_experimentos.md)
+[⬅️ Anterior](19_proyecto_escenarios.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 21. Experimentos y resultados](21_proyecto_experimentos.md)

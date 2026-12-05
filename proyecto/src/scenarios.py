@@ -33,7 +33,7 @@ SCENARIOS = {
     # Sin obstáculos: sirve para revisar que el vehículo avanza y para medir velocidad.
     "abierto": [],
     # Obstáculos sueltos alternando de lado.
-    "disperso": [(20.0, 0.0), (35.0, -2.5), (50.0, 2.0), (65.0, -1.0)],
+    "disperso": [(20.0, 0.8), (35.0, -2.5), (50.0, 2.0), (65.0, -1.0)],
     # Pasillo estrecho: los campos potenciales tienden a oscilar aquí.
     "pasillo": _wall(25.0, 55.0, -2.4) + _wall(25.0, 55.0, 2.4),
     # Trampa en "U" abierta hacia el auto: mínimo local clásico de los campos potenciales.

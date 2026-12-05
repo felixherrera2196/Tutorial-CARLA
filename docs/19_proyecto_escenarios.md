@@ -1,6 +1,6 @@
-# 17. Proyecto · Escenarios de prueba (`scenarios.py`)
+# 19. Proyecto · Escenarios de prueba (`scenarios.py`)
 
-[⬅️ Anterior](16_proyecto_campos_potenciales.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 18. Neuroevolución](18_proyecto_neuroevolucion.md)
+[⬅️ Anterior](18_proyecto_campos_potenciales.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 20. Neuroevolución](20_proyecto_neuroevolucion.md)
 
 ---
 
@@ -102,4 +102,4 @@ una pared atravesada.
 - Viste los cuatro escenarios en tu punto de salida de entrenamiento **y** en el de prueba,
   y todos los obstáculos se colocaron sin avisos.
 
-[⬅️ Anterior](16_proyecto_campos_potenciales.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 18. Neuroevolución](18_proyecto_neuroevolucion.md)
+[⬅️ Anterior](18_proyecto_campos_potenciales.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 20. Neuroevolución](20_proyecto_neuroevolucion.md)

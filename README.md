@@ -42,7 +42,8 @@ contra **campos potenciales**.
    │    └─ Interfaz nativa + RViz2 + tus nodos ► "/carla/ego/sectores" publicado en ROS 2
    │
    └─ Parte IV · Proyecto de investigación
-        └─ Entorno → línea base → neuroevolución → resultados → artículo
+        ├─ Aprende la teoría con ejercicios ► campos potenciales y algoritmos evolutivos (sin CARLA)
+        └─ En CARLA ─────────────────────────► entorno → línea base → neuroevolución → resultados → artículo
 ```
 
 > ✅ **¿Paquete o Docker?** Para aprender y desarrollar, usa el **paquete precompilado**:
@@ -91,12 +92,14 @@ sepas que puedes pasar al siguiente.
 | # | Capítulo | Qué haces |
 |---|----------|-----------|
 | 14 | [Planteamiento y diseño experimental](docs/14_proyecto_planteamiento.md) | Pregunta, hipótesis, contribución, protocolo |
-| 15 | [Entorno base](docs/15_proyecto_entorno.md) | `CarlaEnv`: observación, acción, fin de episodio |
-| 16 | [Línea base: campos potenciales](docs/16_proyecto_campos_potenciales.md) | Método clásico, calibración, sus fallas |
-| 17 | [Escenarios](docs/17_proyecto_escenarios.md) | `abierto`, `disperso`, `pasillo`, `trampa_u`, ruido |
-| 18 | [Neuroevolución](docs/18_proyecto_neuroevolucion.md) | Red, algoritmo genético, aptitud, entrenar |
-| 19 | [Experimentos y resultados](docs/19_proyecto_experimentos.md) | Evaluación, tabla, prueba de Fisher, figuras, videos |
-| 20 | [Escribir el artículo](docs/20_proyecto_articulo.md) | Estructura, figuras, dónde publicar |
+| 15 | [📘 Aprende: campos potenciales](docs/15_aprende_campos_potenciales.md) | Atracción, repulsión, mínimos locales, del robot punto al auto con LiDAR (6 ejercicios sin CARLA) |
+| 16 | [📘 Aprende: algoritmos evolutivos](docs/16_aprende_evolutivos.md) | AG desde cero, operadores, semillas, red neuronal, neuroevolución en 2D, aptitud (6 ejercicios sin CARLA) |
+| 17 | [Entorno base](docs/17_proyecto_entorno.md) | `CarlaEnv`: observación, acción, fin de episodio |
+| 18 | [Línea base: campos potenciales](docs/18_proyecto_campos_potenciales.md) | El método clásico en CARLA, calibración, sus fallas |
+| 19 | [Escenarios](docs/19_proyecto_escenarios.md) | `abierto`, `disperso`, `pasillo`, `trampa_u`, ruido |
+| 20 | [Neuroevolución](docs/20_proyecto_neuroevolucion.md) | Entrenar la red con el algoritmo genético en CARLA |
+| 21 | [Experimentos y resultados](docs/21_proyecto_experimentos.md) | Evaluación, tabla, prueba de Fisher, figuras, videos |
+| 22 | [Escribir el artículo](docs/22_proyecto_articulo.md) | Estructura, figuras, dónde publicar |
 | A | [Anexo: Docker](docs/anexo_docker.md) | CARLA en contenedor, varias instancias |
 
 ---
@@ -155,6 +158,7 @@ Tutorial-CARLA/
 ├── ros2/ros2_ws/src/
 │   └── carla_tutorial_ros/    ← paquete de ROS 2 (parte III)
 └── proyecto/                  ← código del artículo (parte IV)
+    ├── aprende/               ← ejercicios de campos potenciales y algoritmos evolutivos (sin CARLA)
     ├── src/
     └── tests/                 ← pruebas que corren sin CARLA
 ```

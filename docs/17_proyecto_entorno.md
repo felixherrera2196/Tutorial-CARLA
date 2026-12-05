@@ -1,6 +1,6 @@
-# 15. Proyecto · Entorno base (`carla_env.py`)
+# 17. Proyecto · Entorno base (`carla_env.py`)
 
-[⬅️ Anterior](14_proyecto_planteamiento.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 16. Campos potenciales](16_proyecto_campos_potenciales.md)
+[⬅️ Anterior](16_aprende_evolutivos.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 18. Campos potenciales](18_proyecto_campos_potenciales.md)
 
 ---
 
@@ -68,7 +68,7 @@ obs = {
 Además: `progress` (avance hacia la meta), `lateral_offset`, `path_length`, `speed`, `time`.
 
 > 💡 El entorno **no calcula recompensa** a propósito: la aptitud se define en
-> `neuroevolucion.py` (capítulo 18) a partir de `info`. Así puedes cambiarla sin tocar el entorno.
+> `neuroevolucion.py` (capítulo 20) a partir de `info`. Así puedes cambiarla sin tocar el entorno.
 
 ### Parámetros principales (`EnvConfig`)
 
@@ -141,4 +141,4 @@ Anota el factor de tiempo real: con él calculas cuánto tardará el entrenamien
 - Tienes dos puntos de salida con calle recta (entrenamiento y prueba).
 - `check_speed.py` corre y conoces tu factor de tiempo real.
 
-[⬅️ Anterior](14_proyecto_planteamiento.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 16. Campos potenciales](16_proyecto_campos_potenciales.md)
+[⬅️ Anterior](16_aprende_evolutivos.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 18. Campos potenciales](18_proyecto_campos_potenciales.md)

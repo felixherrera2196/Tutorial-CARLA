@@ -1,6 +1,6 @@
-# 19. Proyecto · Experimentos y resultados
+# 21. Proyecto · Experimentos y resultados
 
-[⬅️ Anterior](18_proyecto_neuroevolucion.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 20. Escribir el artículo](20_proyecto_articulo.md)
+[⬅️ Anterior](20_proyecto_neuroevolucion.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 22. Escribir el artículo](22_proyecto_articulo.md)
 
 ---
 
@@ -107,4 +107,4 @@ Guarda y reporta:
 
 - Tienes la tabla de resultados, la prueba estadística, dos figuras y las grabaciones.
 
-[⬅️ Anterior](18_proyecto_neuroevolucion.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 20. Escribir el artículo](20_proyecto_articulo.md)
+[⬅️ Anterior](20_proyecto_neuroevolucion.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 22. Escribir el artículo](22_proyecto_articulo.md)

@@ -1,6 +1,6 @@
-# 16. Proyecto · Línea base: campos potenciales
+# 18. Proyecto · Línea base: campos potenciales
 
-[⬅️ Anterior](15_proyecto_entorno.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 17. Escenarios](17_proyecto_escenarios.md)
+[⬅️ Anterior](17_proyecto_entorno.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 19. Escenarios](19_proyecto_escenarios.md)
 
 ---
 
@@ -17,6 +17,9 @@ el inicio la línea base que tu método tiene que superar.
 ---
 
 ## 🧠 El método
+
+> 📘 La teoría completa, con figuras y ejercicios, está en el [capítulo 15](15_aprende_campos_potenciales.md).
+> Aquí va el resumen y cómo usarlo en CARLA.
 
 El vehículo sigue la suma de dos fuerzas:
 
@@ -119,4 +122,4 @@ Guarda el episodio con el recorder (capítulo 9) para hacer la figura o el video
 - Anotaste los valores finales de `PFConfig`.
 - Viste cómo se comporta en `pasillo` y `trampa_u`.
 
-[⬅️ Anterior](15_proyecto_entorno.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 17. Escenarios](17_proyecto_escenarios.md)
+[⬅️ Anterior](17_proyecto_entorno.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 19. Escenarios](19_proyecto_escenarios.md)

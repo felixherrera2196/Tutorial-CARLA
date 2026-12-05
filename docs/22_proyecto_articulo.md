@@ -1,6 +1,6 @@
-# 20. Proyecto · Escribir el artículo
+# 22. Proyecto · Escribir el artículo
 
-[⬅️ Anterior](19_proyecto_experimentos.md) · [🏠 Inicio](../README.md)
+[⬅️ Anterior](21_proyecto_experimentos.md) · [🏠 Inicio](../README.md)
 
 ---
 
@@ -17,12 +17,12 @@
 | Sección | Extensión | Qué escribir | De dónde sale |
 |---|---|---|---|
 | **Título** | 1 línea | Método + tarea + simulador. Ej.: *"Neuroevolución de controladores reactivos para evasión de obstáculos con LiDAR: comparación con campos potenciales en CARLA"* | Cap. 14 |
-| **Resumen** | 150–250 palabras | Problema, método, escenarios, resultado principal con números, conclusión | Tabla del cap. 19 |
+| **Resumen** | 150–250 palabras | Problema, método, escenarios, resultado principal con números, conclusión | Tabla del cap. 21 |
 | **I. Introducción** | ~1 columna | Por qué la evasión reactiva importa; límites de los campos potenciales (mínimos locales, oscilaciones); qué propones; lista de contribuciones | Cap. 14 |
 | **II. Trabajo relacionado** | ~1 columna | Campos potenciales y sus variantes; redes evolutivas para evasión (p. ej. Eraqi et al., 2016); NEAT y neuroevolución vs. RL con gradiente; simuladores (CARLA) | Lectura |
-| **III. Método** | 1–1.5 columnas | Entorno y observación (sectores, meta), acción, red (74 parámetros), AG (tabla de parámetros), función de aptitud (tabla), campos potenciales (ecuación y parámetros) | Caps. 15, 16, 18 |
-| **IV. Configuración experimental** | ~0.5 columna | CARLA 1.0, mapa, puntos de salida, escenarios (figura), protocolo de entrenamiento/prueba, semillas, hardware y factor de tiempo real | Caps. 10, 17, 19 |
-| **V. Resultados** | 1–1.5 columnas | Curva de aprendizaje, tabla de resultados con p-valores, figura de tasa de éxito, trayectorias en la `trampa_u`, ablaciones | Cap. 19 |
+| **III. Método** | 1–1.5 columnas | Entorno y observación (sectores, meta), acción, red (74 parámetros), AG (tabla de parámetros), función de aptitud (tabla), campos potenciales (ecuación y parámetros) | Caps. 17, 18, 20 |
+| **IV. Configuración experimental** | ~0.5 columna | CARLA 1.0, mapa, puntos de salida, escenarios (figura), protocolo de entrenamiento/prueba, semillas, hardware y factor de tiempo real | Caps. 10, 19, 21 |
+| **V. Resultados** | 1–1.5 columnas | Curva de aprendizaje, tabla de resultados con p-valores, figura de tasa de éxito, trayectorias en la `trampa_u`, ablaciones | Cap. 21 |
 | **VI. Discusión** | ~0.5 columna | Por qué la red evita el mínimo local; dónde falla; costo de entrenamiento vs. cero entrenamiento del clásico; limitaciones (obstáculos estáticos, un vehículo, simulación) | Tus resultados |
 | **VII. Conclusiones y trabajo futuro** | 1 párrafo | Resumen + siguiente paso: seguimiento de waypoints, obstáculos dinámicos, comparación con PPO/SAC, pasar a un vehículo real con ROS 2 (caps. 11–12) | |
 
@@ -106,12 +106,12 @@ cercana (los congresos latinoamericanos suelen tener revisiones más cortas) y r
 
 ## 🏆 Checklist final del proyecto
 
-- [ ] Entorno, línea base y escenarios funcionando (caps. 15–17).
-- [ ] Entrenamientos con 3–5 semillas (cap. 18).
-- [ ] Tabla, prueba estadística, figuras y videos (cap. 19).
-- [ ] Artículo escrito y enviado (cap. 20).
+- [ ] Entorno, línea base y escenarios funcionando (caps. 17–19).
+- [ ] Entrenamientos con 3–5 semillas (cap. 20).
+- [ ] Tabla, prueba estadística, figuras y videos (cap. 21).
+- [ ] Artículo escrito y enviado (cap. 22).
 
 **Siguiente proyecto:** seguimiento de waypoints con neuroevolución contra Pure Pursuit
 (la base está en `python/06_waypoints.py`, capítulo 8).
 
-[⬅️ Anterior](19_proyecto_experimentos.md) · [🏠 Inicio](../README.md)
+[⬅️ Anterior](21_proyecto_experimentos.md) · [🏠 Inicio](../README.md)

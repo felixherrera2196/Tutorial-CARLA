@@ -1,11 +1,13 @@
 # 14. Proyecto · Planteamiento del artículo y diseño experimental
 
-[⬅️ Anterior](13_solucion_problemas.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 15. Entorno base](15_proyecto_entorno.md)
+[⬅️ Anterior](13_solucion_problemas.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 15. Aprende campos potenciales](15_aprende_campos_potenciales.md)
 
 ---
 
-> 🧭 **Aquí empieza la parte del proyecto.** Los capítulos 14 a 20 llevan, paso a paso, del
-> código al artículo: comparar una **red neuronal entrenada con un algoritmo genético
+> 🧭 **Aquí empieza la parte del proyecto.** Los capítulos 14 a 22 llevan, paso a paso, de la
+> teoría al código y del código al artículo. Los capítulos 15 y 16 enseñan **campos potenciales**
+> y **algoritmos evolutivos** desde cero con ejercicios que no necesitan CARLA; del 17 en
+> adelante se aplica todo en el simulador. El objetivo: comparar una **red neuronal entrenada con un algoritmo genético
 > (neuroevolución)** contra un método clásico (**campos potenciales**) para **evadir
 > obstáculos con LiDAR** en CARLA 1.0.
 
@@ -75,6 +77,9 @@ en escenarios donde estos fallan (mínimos locales, pasillos estrechos)?
 ```text
 proyecto/
 ├── requirements.txt
+├── aprende/                   ← ejercicios de los capítulos 15 y 16 (sin CARLA)
+│   ├── campos_potenciales/    ← cp01 ... cp06
+│   └── evolutivos/            ← ev01 ... ev06
 ├── src/
 │   ├── carla_env.py           ← entorno: vehículo, LiDAR, colisión, obstáculos, fin de episodio
 │   ├── lidar_utils.py         ← nube de puntos -> sectores (sin CARLA)
@@ -87,6 +92,7 @@ proyecto/
 │   ├── resumen.py             ← tabla de resultados + prueba estadística
 │   ├── graficar.py            ← figuras para el artículo
 │   ├── ver_individuo.py       ← ver manejar a un método (y grabarlo)
+│   ├── mundo_juguete.py       ← mundo 2D con la misma interfaz que CarlaEnv (sin CARLA)
 │   ├── buscar_spawn_recto.py  ← encontrar calles rectas
 │   └── check_speed.py         ← velocidad de simulación del entorno
 └── tests/
@@ -114,13 +120,14 @@ python proyecto/tests/test_flujo_simulado.py
 | Semana | Capítulos | Entregable |
 |---|---|---|
 | 1 | 0–10 | CARLA funcionando y entendido |
-| 2 | 14–17 | Entorno, campos potenciales calibrados, escenarios probados |
-| 3 | 18 | Entrenamientos (corren solos, de noche) |
-| 4 | 19 | Evaluación, tabla, figuras y videos |
-| 5 | 20 | Artículo escrito |
+| 2 | 14–16 | Teoría y ejercicios de campos potenciales y algoritmos evolutivos (sin CARLA) |
+| 3 | 17–19 | Entorno, campos potenciales calibrados, escenarios probados |
+| 4 | 20 | Entrenamientos (corren solos, de noche) |
+| 5 | 21 | Evaluación, tabla, figuras y videos |
+| 6 | 22 | Artículo escrito |
 
 En paralelo, desde la semana 1: elige el congreso o revista y su fecha límite, y lee 5 a 8
-artículos para el estado del arte (capítulo 20).
+artículos para el estado del arte (capítulo 22).
 
 ---
 
@@ -129,4 +136,4 @@ artículos para el estado del arte (capítulo 20).
 - Puedes explicar la pregunta, las hipótesis y la contribución en 1 minuto.
 - Las dos pruebas sin simulador pasan.
 
-[⬅️ Anterior](13_solucion_problemas.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 15. Entorno base](15_proyecto_entorno.md)
+[⬅️ Anterior](13_solucion_problemas.md) · [🏠 Inicio](../README.md) · [➡️ Siguiente: 15. Aprende campos potenciales](15_aprende_campos_potenciales.md)
